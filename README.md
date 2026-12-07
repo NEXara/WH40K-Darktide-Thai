@@ -18,13 +18,6 @@
 - เพิ่มคำอธิบาย Talent, Keystone และ Acts of Faith ทั้ง 6 สกิลของ Sister Novitiate พร้อมภูมิหลัง Penance และซับบทพูดชุดแรก
 - เพิ่มคำแปลกิจกรรม Defend the Faithful และเทียบข้อความกับเกมแพตช์ 1.14.0 (Steam build 27094492)
 
-## อัปเดต 1.0.4
-
-- เพิ่มคำแปลใหม่ 381 Key รวมคติหน้าโหลด 310 รายการ คงวลี Imperialis Dominatus เป็นอังกฤษ
-- เก็บตกคำอธิบาย Penance หลายคลาสและเงื่อนไขภารกิจ Ransacked Routes
-- ใน Custom เลือก **Story Events & Loading** เพื่อแปลเนื้อเรื่อง กิจกรรม คติหน้าโหลด และข้อความช่วยเหลือ หมวดนี้อยู่ใน **Missions & Events** เมื่อใช้โหมดรวม
-- แก้เป้าหมายภารกิจจากเปิดสะพานเป็นปิดสะพานตามข้อความเกม
-
 ## ดูตัวอย่างในเกม
 
 [![กดดูคลิป Preview ม็อดแปลไทย Darktide](https://i.ytimg.com/vi/UfbwgEBtZoI/hqdefault.jpg)](https://www.youtube.com/watch?v=UfbwgEBtZoI)
