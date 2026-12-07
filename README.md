@@ -14,7 +14,7 @@
 
 ## อัปเดต 1.1.0
 
-- เพิ่มคำแปล 275 รายการและแก้คำแปลเดิม 2 รายการ
+- เพิ่มคำแปล 317 รายการและแก้คำแปลเดิม 2 รายการ
 - เพิ่มคำอธิบาย Talent, Keystone และ Acts of Faith ทั้ง 6 สกิลของ Sister Novitiate พร้อมภูมิหลัง Penance และซับบทพูดชุดแรก
 - เพิ่มคำแปลกิจกรรม Defend the Faithful และเทียบข้อความกับเกมแพตช์ 1.14.0 (Steam build 27094492)
 
@@ -26,7 +26,7 @@
 
 ## ติดตั้งครั้งแรก
 
-1. ไปที่หน้า **[Releases](https://github.com/NEXara/WH40K-Darktide-Thai/releases/latest)** แล้วดาวน์โหลดไฟล์ **WH40K-Darktide-Thai-1.1.0.zip** ในส่วน Assets — ไม่ใช่ Source code (zip)
+1. ไปที่หน้า **[Releases](https://github.com/NEXara/WH40K-Darktide-Thai/releases/latest)** แล้วดาวน์โหลดไฟล์ **WH40K-Darktide-Thai-1.1.0-20261208.zip** ในส่วน Assets — ไม่ใช่ Source code (zip)
 2. แตก ZIP **ทั้งชุด** ลงโฟลเดอร์ใหม่ อย่าเปิดโปรแกรมจากใน ZIP และอย่าแยกไฟล์ `.exe` ออกจากโฟลเดอร์ `package`
 3. ปิดเกม แล้วเปิด **WH40K-Darktide-Thai-Mod.exe**
 4. กด **เลือกเกม** และเลือกโฟลเดอร์หลักของ Darktide เช่น
